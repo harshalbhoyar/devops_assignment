@@ -1,0 +1,6 @@
+asgiref==3.11.0
+Django==5.1.15
+django-cors-headers==4.9.0
+psycopg2-binary==2.9.11
+sqlparse==0.5.5
+gunicorn==21.2.0
